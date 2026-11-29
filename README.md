@@ -119,4 +119,4 @@ demo.dataverse.org.
 
 ## License
 
-MIT. Author: [Aluísio Ricardo Marques Pulga](https://www.linkedin.com/in/aluisiopulga).
+MIT. Author: [Aluisio Ricardo Marques Pulga](https://www.linkedin.com/in/aluisiopulga).
